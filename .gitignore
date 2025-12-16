@@ -1,0 +1,9 @@
+# Entorno Virtual de Python (CRÍTICO: No subir librerías)
+.venv/
+
+# Archivos de caché y temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de VS Code
+.vscode/
